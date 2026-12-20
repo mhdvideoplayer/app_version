@@ -1,6 +1,6 @@
 {
-  "change": true,
-  "con": true,
+  "change": false,
+  "con": false,
   "title": "Temporary Server Error",
   "subtitle": "Please Update MHDAllKarPlayer Pro",
   "link": "https://play.google.com/store/apps/details?id=com.mhd.videoplayer",
