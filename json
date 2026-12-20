@@ -1,10 +1,10 @@
 {
   "change": true,
-  "con": false,
+  "con": true,
   "title": "Temporary Server Error",
   "subtitle": "Please Update MHDAllKarPlayer Pro",
   "link": "https://play.google.com/store/apps/details?id=com.mhd.videoplayer",
-  "universon": "1.0.1",
+  "universon": "1.0.0",
   "universondetails": "UI fix So Please Update",
   "facebook": "https://www.facebook.com/share/1DFpvPzLhx/",
   "telegram": "https://t.me/movies_free_trailers",
